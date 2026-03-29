@@ -1,0 +1,5 @@
+# Local gitignore for cnn folder
+__pycache__/
+*.py[cod]
+*.keras
+models/saved/

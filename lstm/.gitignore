@@ -1,0 +1,5 @@
+# Local gitignore for lstm folder
+__pycache__/
+*.py[cod]
+*.keras
+models/saved/

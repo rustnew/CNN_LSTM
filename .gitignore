@@ -1,0 +1,41 @@
+# Global gitignore for the project
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data
+*.zip
+*.csv
+*.h5
+*.keras
+*.pkl
+
+# Models
+models/saved/
+*.h5
+*.keras
+
+# Results
+results/
+*.png
+*.jpg
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
